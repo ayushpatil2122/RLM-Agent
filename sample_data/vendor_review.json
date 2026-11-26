@@ -1,0 +1,77 @@
+{
+  "review_date": "2026-03-18",
+  "vendors": [
+    {
+      "name": "Northwind Analytics",
+      "category": "analytics",
+      "annual_cost": 48000,
+      "soc2": true,
+      "data_residency": "eu-west-1",
+      "contract_end": "2027-01-31",
+      "notes": "Preferred vendor; supports SSO."
+    },
+    {
+      "name": "Contoso Data",
+      "category": "warehouse",
+      "annual_cost": 72000,
+      "soc2": false,
+      "data_residency": "us-east-1",
+      "contract_end": "2026-12-15",
+      "notes": "SOC 2 report expired in 2025."
+    },
+    {
+      "name": "Fabrikam Cloud",
+      "category": "infrastructure",
+      "annual_cost": 96000,
+      "soc2": null,
+      "data_residency": "eu-central-1",
+      "contract_end": "2027-06-30",
+      "notes": "Security questionnaire not returned."
+    },
+    {
+      "name": "Tailspin Labs",
+      "category": "analytics",
+      "annual_cost": 39000,
+      "soc2": true,
+      "data_residency": "us-west-2",
+      "contract_end": "2026-09-01",
+      "notes": "Cheapest option; limited EU support."
+    },
+    {
+      "name": "Adventure Works",
+      "category": "support",
+      "annual_cost": 24000,
+      "soc2": true,
+      "data_residency": "eu-west-1",
+      "contract_end": "2027-03-31",
+      "notes": "24/7 support; onboarding fee applies."
+    },
+    {
+      "name": "Wingtip Toys",
+      "category": "warehouse",
+      "annual_cost": 51000,
+      "soc2": null,
+      "data_residency": "ap-southeast-1",
+      "contract_end": "2026-11-30",
+      "notes": "No EU data residency."
+    },
+    {
+      "name": "Litware Security",
+      "category": "security",
+      "annual_cost": 30000,
+      "soc2": true,
+      "data_residency": "eu-west-1",
+      "contract_end": "2028-02-28",
+      "notes": "Provides penetration testing and incident response."
+    },
+    {
+      "name": "Proseware",
+      "category": "analytics",
+      "annual_cost": 45000,
+      "soc2": false,
+      "data_residency": "eu-west-1",
+      "contract_end": "2027-04-30",
+      "notes": "Claims SOC 2 verbally, but no report attached."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+ticket_id,created_at,customer,category,priority,status,owner,subject,description
+TCK-1001,2026-03-01T09:07:00Z,Northwind,Billing,High,Open,Ava,Duplicate charge on invoice,Customer was charged twice for the same invoice.
+TCK-1002,2026-03-02T10:14:00Z,Contoso,Billing,High,Open,Ava,Duplicate charge on invoice,Customer reports two charges of $140 for invoice INV-5002.
+TCK-1003,2026-03-03T11:21:00Z,Fabrikam,Identity,High,Open,Noah,Cannot sign in after SSO change,SAML login loops back to the sign-in page.
+TCK-1004,2026-03-04T12:28:00Z,Tailspin,Data,Medium,In progress,Mia,Export times out for large workspace,CSV export fails after roughly two minutes.
+TCK-1005,2026-03-05T13:35:00Z,Adventure Works,Billing,High,Open,Ava,Duplicate charge on invoice,Customer reports two charges of $170 for invoice INV-5005.
+TCK-1006,2026-03-06T14:42:00Z,Wingtip,Mobile,High,Open,Noah,Mobile app crashes on dashboard,The Android app closes when opening the dashboard tab.
+TCK-1007,2026-03-07T15:49:00Z,Litware,Data,High,In progress,Mia,Dashboard totals do not match export,Dashboard and CSV disagree by about 2 percent.
+TCK-1008,2026-03-08T16:56:00Z,Proseware,Identity,Medium,Resolved,Ethan,Password reset email missing,Reset email was delayed by the mail provider.
+TCK-1009,2026-03-09T08:03:00Z,Blue Yonder,Platform,Low,Waiting,,Need help configuring SCIM,Customer wants to sync users from their identity provider.
+TCK-1010,2026-03-10T09:10:00Z,Woodgrove,Billing,Low,Resolved,Ava,Invoice address is wrong,Billing address was updated after the invoice was issued.
+TCK-1011,2026-03-11T10:17:00Z,Coho,Billing,High,Open,Ava,Duplicate charge on invoice,Customer reports two charges of $230 for invoice INV-5011.
+TCK-1012,2026-03-12T11:24:00Z,Alpine,Platform,Medium,Open,Liam,Webhook retries are too aggressive,Customer sees repeated webhook deliveries after a timeout.
+TCK-1013,2026-03-13T12:31:00Z,Northwind,Billing,High,Open,Ava,Duplicate charge on invoice,Customer was charged twice for the same invoice.
+TCK-1014,2026-03-14T13:38:00Z,Contoso,Billing,High,Waiting,Ava,Refund not received,Refund was approved but has not appeared on the customer statement.
+TCK-1015,2026-03-15T14:45:00Z,Fabrikam,Identity,High,Open,Noah,Cannot sign in after SSO change,SAML login loops back to the sign-in page.
+TCK-1016,2026-03-16T15:52:00Z,Tailspin,Data,Medium,In progress,Mia,Export times out for large workspace,CSV export fails after roughly two minutes.
+TCK-1017,2026-03-17T16:59:00Z,Adventure Works,Billing,High,Open,Ava,Duplicate charge on invoice,Customer reports two charges of $290 for invoice INV-5017.
+TCK-1018,2026-03-18T08:06:00Z,Wingtip,Mobile,High,Open,,Mobile app crashes on dashboard,The Android app closes when opening the dashboard tab.
+TCK-1019,2026-03-01T09:13:00Z,Litware,Data,High,In progress,Mia,Dashboard totals do not match export,Dashboard and CSV disagree by about 2 percent.
+TCK-1020,2026-03-02T10:20:00Z,Proseware,Identity,Medium,Resolved,Ethan,Password reset email missing,Reset email was delayed by the mail provider.
+TCK-1021,2026-03-03T11:27:00Z,Blue Yonder,Platform,High,Waiting,Liam,Need help configuring SCIM,Customer wants to sync users from their identity provider.
+TCK-1022,2026-03-04T12:34:00Z,Woodgrove,Billing,Low,Resolved,Ava,Invoice address is wrong,Billing address was updated after the invoice was issued.
+TCK-1023,2026-03-05T13:41:00Z,Coho,Billing,High,Open,Ava,Duplicate charge on invoice,Customer reports two charges of $350 for invoice INV-5023.
+TCK-1024,2026-03-06T14:48:00Z,Alpine,Platform,Medium,Open,Liam,Webhook retries are too aggressive,Customer sees repeated webhook deliveries after a timeout.
+TCK-1025,2026-03-07T15:55:00Z,Northwind,Billing,High,Open,Ava,Duplicate charge on invoice,Customer was charged twice for the same invoice.
+TCK-1026,2026-03-08T16:02:00Z,Contoso,Billing,High,Waiting,Ava,Refund not received,Refund was approved but has not appeared on the customer statement.
+TCK-1027,2026-03-09T08:09:00Z,Fabrikam,Identity,High,Open,,Cannot sign in after SSO change,SAML login loops back to the sign-in page.
+TCK-1028,2026-03-10T09:16:00Z,Tailspin,Data,High,In progress,Mia,Export times out for large workspace,CSV export fails after roughly two minutes.
+TCK-1029,2026-03-11T10:23:00Z,Adventure Works,Billing,High,Open,Ava,Duplicate charge on invoice,Customer reports two charges of $410 for invoice INV-5029.
+TCK-1030,2026-03-12T11:30:00Z,Wingtip,Mobile,High,Open,Noah,Mobile app crashes on dashboard,The Android app closes when opening the dashboard tab.
+TCK-1031,2026-03-13T12:37:00Z,Litware,Data,High,In progress,Mia,Dashboard totals do not match export,Dashboard and CSV disagree by about 2 percent.
+TCK-1032,2026-03-14T13:44:00Z,Proseware,Identity,Medium,Resolved,Ethan,Password reset email missing,Reset email was delayed by the mail provider.
+TCK-1033,2026-03-15T14:51:00Z,Blue Yonder,Platform,Low,Waiting,Liam,Need help configuring SCIM,Customer wants to sync users from their identity provider.
+TCK-1034,2026-03-16T15:58:00Z,Woodgrove,Billing,Low,Resolved,Ava,Invoice address is wrong,Billing address was updated after the invoice was issued.
+TCK-1035,2026-03-17T16:05:00Z,Coho,Billing,High,Open,Ava,Duplicate charge on invoice,Customer reports two charges of $470 for invoice INV-5035.
+TCK-1036,2026-03-18T08:12:00Z,Alpine,Platform,Medium,Open,,Webhook retries are too aggressive,Customer sees repeated webhook deliveries after a timeout.
